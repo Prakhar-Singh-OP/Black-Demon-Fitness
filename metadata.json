@@ -1,6 +1,0 @@
-{
-  "name": "Black Demon Fitness",
-  "description": "Premium gym management platform with member records, QR & biometric attendance architecture, PhonePe payments, Google Sign-In, WebAuthn passkeys, and WhatsApp Business Center.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
